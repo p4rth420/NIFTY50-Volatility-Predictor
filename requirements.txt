@@ -1,0 +1,10 @@
+yfinance>=1.0
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+arch>=7.0
+lightgbm>=4.0
+torch>=2.2
+matplotlib>=3.8
+pytest>=8.0
+reportlab>=4.0

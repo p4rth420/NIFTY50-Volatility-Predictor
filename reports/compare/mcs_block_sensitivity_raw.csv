@@ -1,0 +1,4 @@
+,squared_error,qlike
+block 10,"HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, Combo-X, Combo-VIX","LSTM, HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, LSTM-VIX, Combo-X, Combo-VIX"
+block 20,"HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, Combo-X, Combo-VIX","LSTM, HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, LSTM-VIX, Combo-X, Combo-VIX"
+block 40,"HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, Combo-X, Combo-VIX","LightGBM, LSTM, HAR-X, LightGBM-X, LSTM-X, HAR-VIX, LightGBM-VIX, LSTM-VIX, Combo-X, Combo-VIX"

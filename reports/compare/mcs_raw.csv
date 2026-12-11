@@ -1,0 +1,14 @@
+,p_squared_error,in_90pct_squared_error,rank_squared_error,p_qlike,in_90pct_qlike,rank_qlike
+Combo-VIX,0.378,True,3,0.677,True,5
+Combo-X,1.0,True,1,1.0,True,1
+GARCH,0.0042,False,12,0.0454,False,12
+HAR-RV,0.0042,False,11,0.047,False,11
+HAR-VIX,0.3554,True,6,0.271,True,8
+HAR-X,0.378,True,2,0.756,True,2
+LSTM,0.0226,False,9,0.271,True,7
+LSTM-VIX,0.0284,False,8,0.271,True,9
+LSTM-X,0.3554,True,7,0.756,True,3
+LightGBM,0.0226,False,10,0.0852,False,10
+LightGBM-VIX,0.3554,True,5,0.6012,True,6
+LightGBM-X,0.378,True,4,0.756,True,4
+Naive,0.0,False,13,0.0058,False,13
